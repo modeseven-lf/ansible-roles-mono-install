@@ -1,4 +1,4 @@
-ansible>=2.10
+ansible>=13.6.0
 ansible-lint>=6.0.0
 molecule>=6.0.0
 molecule-plugins[podman]>=23.0.0
